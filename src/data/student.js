@@ -4,7 +4,7 @@ const students = [
     id: "HE",
     name: "",
     major: "SE",
-    gpa: ,
+    gpa: 0,
   },
   {
     id: "HE170001",
